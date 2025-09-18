@@ -1,0 +1,24 @@
+# SAKTHIBALAWEBRADIO
+
+![Logo](path-to-your-logo.png)
+
+**SAKTHIBALAWEBRADIO** is a web-based radio streaming platform designed to let users listen to live radio online seamlessly. Built for simplicity, speed, and accessibility.
+
+---
+
+## Features
+
+- Live radio streaming from multiple channels
+- User-friendly interface
+- Supports desktop and mobile
+- Lightweight and fast
+- Open-source and customizable
+
+---
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/YourUsername/SAKTHIBALAWEBRADIO.git
